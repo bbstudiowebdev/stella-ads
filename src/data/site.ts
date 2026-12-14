@@ -177,10 +177,10 @@ export const site = {
     h2: 'New locations on the way',
     body: "We're adding more billboard sites soon. Tell us where you'd like to advertise and we'll let you know as soon as new locations go live.",
     cta: 'Get notified',
-    /** Client will name upcoming sites later (Q10). */
+    /** Proposed sites named by the client 2026-12-15; the last slot stays unnamed (Q10). */
     slots: [
-      { tag: 'New site', name: 'Location to be announced', note: 'Coming soon' },
-      { tag: 'New site', name: 'Location to be announced', note: 'Coming soon' },
+      { tag: 'Proposed · 3m x 6m cantilever', name: 'Stellenberg', note: 'Stellenberg Rd, between Rubidium Rd and Solomon Mahlangu Dr, Equestria' },
+      { tag: 'Proposed · 3m x 6m cantilever', name: 'Glenwood', note: 'Glenwood Rd, between Jan Masilela Rd and Oberon Dr, Lynnwood Park' },
       { tag: 'New site', name: 'Location to be announced', note: 'Coming soon' },
     ],
   },
