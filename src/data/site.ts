@@ -134,7 +134,7 @@ export const site = {
       lon: 28.314,
       traffic: '', // on request (client, Q5)
       price: 'R 7,000/mo',
-      availability: 'Available 1 Dec',
+      availability: 'Available',
       available: true,
       photos: [
         { src: solomonSouth, alt: 'Aerial drone view of Solomon Mahlangu Drive southbound traffic, Pretoria' },
@@ -148,8 +148,8 @@ export const site = {
       lon: 28.094,
       traffic: '', // on request (client, Q5)
       price: 'R 9,000/mo',
-      availability: 'Occupied',
-      available: false,
+      availability: 'Available',
+      available: true,
       photos: [
         { src: olievenWest, alt: 'Olievenhoutbosh West billboard beside the road, Centurion' },
         { src: olievenEast, alt: 'Second view of the Olievenhoutbosh billboard, Centurion', position: '50% 14%' },
@@ -163,8 +163,8 @@ export const site = {
       lon: 28.12,
       traffic: '', // on request (client, Q5)
       price: 'R 9,000/mo',
-      availability: 'Occupied',
-      available: false,
+      availability: 'Available',
+      available: true,
       photos: [
         { src: olievenEast, alt: 'Olievenhoutbosh East billboard on a pole beside the road, Centurion', position: '50% 14%' },
         { src: olievenWest, alt: 'Second view of the Olievenhoutbosh billboard, Centurion' },
